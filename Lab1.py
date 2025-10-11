@@ -1,4 +1,4 @@
-age = 20
+age = 16
 height = 1.80
 name = "Дмитро"
 is_student = True
